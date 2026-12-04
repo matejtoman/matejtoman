@@ -1,5 +1,4 @@
 <table border="0">
-<tr>
 <td valign="top">
 
 ### Matej Toman
@@ -27,5 +26,4 @@ Design in code. I build my own sites and design systems with Claude Code, Figma 
 Open to senior and lead product design roles. Remote, EU / US.
 
 </td>
-</tr>
 </table>
