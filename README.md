@@ -14,7 +14,7 @@ Senior product designer in Prague. I turn ideas and early-stage startups into pr
 
 ### What I do here
 
-Design in code. I build my own sites and design systems with Claude Code, Figma MCP and Astro, from the first sketch to the deploy. Most repos are private client work. Examples on request.
+Design in code. I build my own sites and design systems with Claude Code, Figma MCP and Astro, from the first sketch to the deploy. The code behind [matejtoman.com](https://github.com/matejtoman/matejtoman.com) is public: Astro, a responsive image and video pipeline, strict security headers. Most other repos are private client work. Examples on request.
 
 ### Elsewhere
 
