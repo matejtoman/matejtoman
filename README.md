@@ -1,6 +1,3 @@
-<table border="0">
-<td valign="top">
-
 ### Matej Toman
 
 Senior product designer in Prague. I turn ideas and early-stage startups into products people actually use: concept, UX, UI, brand and the design system the team keeps building on.
@@ -24,6 +21,3 @@ Design in code. I build my own sites and design systems with Claude Code, Figma 
 [matejtoman.com](https://www.matejtoman.com) · [LinkedIn](https://www.linkedin.com/in/matejtoman/) · [X](https://x.com/matejtoman) · [info@matejtoman.com](mailto:info@matejtoman.com)
 
 Open to senior and lead product design roles. Remote, EU / US.
-
-</td>
-</table>
