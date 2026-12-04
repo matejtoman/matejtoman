@@ -27,8 +27,5 @@ Design in code. I build my own sites and design systems with Claude Code, Figma 
 Open to senior and lead product design roles. Remote, EU / US.
 
 </td>
-<td valign="top" width="280">
-<img src="matej.jpg" width="260" alt="Matej Toman">
-</td>
 </tr>
 </table>
